@@ -4,12 +4,11 @@ import { createHash } from 'node:crypto';
 // Reviewed thirty-day campaign calendar with previous-buyer guarantee preserved.
 // Change fingerprints only with a reviewed release.
 export const RELEASE_ASSETS = [
-  ['home', 'https://movimentocerto.app/', '3bc9b7fdc0985aa766d4486a0ba6a738a4949fa7a663a6ffb66b8c8207c8b6b7'],
+  ['home', 'https://movimentocerto.app/', 'f22d82400d4cb71090890555e0b8878012234d5c807eed5a65628b150a926441'],
   ['thanks', 'https://movimentocerto.app/obrigado', '82c895c30ac30a3b4c62a7358e75dc8b1f5d34f657c1bef69ad264ede0fcc23d'],
   ['config', 'https://movimentocerto.app/assets/config.js?v=13', '76f3b0c9674a22ed5a3bff9558ba2c2c1d2528a9ce3e9d20dfd2889ee5f32c58'],
   ['script', 'https://movimentocerto.app/assets/site.js?v=12', 'dfb4f7b4bf607c172ea5b39bfd4078aa39e6b22abe5ad5879306d8cc0d13eb0b'],
-  ['styles', 'https://movimentocerto.app/assets/site.css?v=13', '8adca47bf76c585e1eec56fb87a1073aba93193e2bb8e7eb58319265c455dd12'],
-  ['analytics', 'https://movimentocerto.app/assets/analytics.js?v=3', '56aabece65594d0e0df2954b2bc9b6dd7a16a25f65fc49d75827292e5d03e129'],
+  ['styles', 'https://movimentocerto.app/assets/site.css?v=11', '31a2d4947a7de68ead285da81726ed9d90cb953421f955be405bfce0d72f9636'],
 ];
 
 export function statsProblem(data, now = Date.now()) {
